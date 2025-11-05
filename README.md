@@ -76,16 +76,6 @@ npm start
 
 ---
 
-## 📦 Build For Production
-
-```bash
-npm run build
-```
-
-Deploy on: **Vercel / Netlify / GitHub Pages**
-
----
-
 ## 🎯 Purpose
 
 This tool helps students and developers **understand memory management and page replacement algorithms** visually — making OS concepts easier to grasp.
